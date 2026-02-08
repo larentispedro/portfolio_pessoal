@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FIM GOOGLE FONTS -->
+    <!-- BOOTSTRAP ICONS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"> 
+    <!-- FIM BOOTSTRAP ICONS -->
+    <link rel="stylesheet" href="style.css">
+    <title>Portfólio</title>
+</head>
+<body>
+    
+    <header>
+        <div class="interface">
+             <div class="logo">
+               <a href="#inicio">
+                    <img src="images/logo.png" alt="Logo do site">
+                </a>
+             </div><!--logo-->
+
+             <nav class="menu-desktop">
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#projetos">Projetos</a></li>
+                </ul>
+             </nav>
+
+             <div class="btn-contato">
+                <a href="#contato">
+                    <button>Contato</button>
+                </a>
+             </div>
+        </div><!--interface-->
+    </header>
+
+    <main>
+        <!-- INÍCIO -->
+        <section id="inicio" class="topo-do-site">
+            <div class="interface">
+                <div class="flex">
+                    <div class="txt-topo-site">
+                        <h1>EM CONSTANTE APRENDIZADO<span>.</span></h1>
+                        <p>Acredito que o aprendizado é um processo que nunca termina. Cada desafio, cada projeto e cada experiência representam uma oportunidade de expandir meus conhecimentos e aprimorar minhas habilidades. Estou sempre em busca de evoluir, explorando novas ideias, tecnologias e formas de criar soluções criativas e eficientes. Para mim, estar em constante aprendizado significa não apenas crescer como profissional, mas também como pessoa, preparado para enfrentar novos caminhos e transformar obstáculos em conquistas.</p>
+                        
+                        <div class="btn-contato">
+                            <a href="#contato">
+                                <button>Entre em contato</button>
+                            </a>
+                        </div>
+                    </div><!--topo-do-site-->
+                    
+                    <div class="img-topo-site">
+                        <img src="images/pessoa.png" alt="Foto genérica">
+                    </div><!--img-topo-site-->
+                </div><!--flex-->
+            </div><!--interface-->
+        </section><!--topo-do-site-->
+
+        <!-- SOBRE -->
+        <section id="sobre" class="sobre">
+            <div class="interface">
+                <div class="flex">
+                    <div class="img-sobre">
+                        <img src="images/foto.png" alt="Imagem de Pedro">
+                    </div><!--img-sobre-->
+
+                    <div class="txt-sobre">
+                        <h2>MUITO PRAZER, <SPAN> SOU PEDRO LARENTIS.</SPAN></h2>
+                        <p>Meu nome é Pedro Augusto Larentis Maldaner, tenho 18 anos e moro em Chapecó, Santa Catarina.
+                        Atualmente, sou estudante do 2º período de Sistemas de Informação na Universidade do Oeste de Santa Catarina (UNOESC).</p>
+                        <p>Estou em constante busca por aprimorar meus conhecimentos e desenvolver novas habilidades na área de tecnologia, pois acredito que o aprendizado contínuo é fundamental para meu crescimento pessoal e profissional.</p>
+                        <div class="btn-social">
+                            <a href="https://www.instagram.com/pedro_larentis" target="_blank"><button><i class="bi bi-instagram"></i></button></a>
+                            <a href="https://github.com/larentispedro" target="_blank"><button><i class="bi bi-github"></i></button></a>
+                            <a href="https://www.linkedin.com/in/pedro-augusto-larentis-maldaner-99a974271" target="_blank"><button><i class="bi bi-linkedin"></i></button></a>
+                        </div><!--btn-social-->
+                    </div><!--txt-sobre-->
+                </div><!--flex-->
+            </div><!--interface-->
+        </section><!--sobre-->
+
+        <!-- PROJETOS -->
+        <section id="projetos" class="portfolio">
+            <div class="interface">
+                <h2 class="titulo">MEU <span>PORTFÓLIO.</span></h2>
+                <div class="flex">
+                    <a href="https://larentispedro.github.io/atividade1/" target="_blank">
+                        <div class="img-port" style="background-image: url(images/Atividade01.png);">
+                            <div class="overlay">Projeto 1</div>
+                        </div>
+                    </a>
+                    <a href="https://larentispedro.github.io/atividade2/" target="_blank">
+                        <div class="img-port" style="background-image: url(images/Atividade02.png);">
+                            <div class="overlay">Projeto 2</div>
+                        </div>
+                    </a>
+                    <a href="https://larentispedro.github.io/atividade4/" target="_blank">
+                        <div class="img-port" style="background-image: url(images/Atividade03.png);">
+                            <div class="overlay">Projeto 3</div>
+                        </div>
+                    </a>
+                </div><!--flex-->
+            </div><!--interface-->
+        </section><!--portfolio-->
+
+        <!-- CONTATO -->
+        <section id="contato" class="formulario">
+            <div class="interface">
+                <h2 class="titulo">FALE <span>COMIGO.</span></h2>
+
+               <form action="">
+                    <input type="text" placeholder="Seu nome completo:" required>
+                    <input type="text" placeholder="Seu e-mail:" required>
+                    <input type="text" placeholder="Seu celular:">
+                    <textarea placeholder="Sua mensagem" required></textarea>
+                    <div class="btn-enviar"><input type="submit" value="ENVIAR"></div>
+                </form>
+            </div><!--interface-->
+        </section><!--formulario-->
+                    
+    </main>
+
+    <footer>
+            <div class="interface">
+               <div class="line-footer">
+                <div class="flex">
+                <div class="logo-footer">
+                      <a href="#inicio">
+                        <img src="images/logo.png" alt="Logo do site">
+                        </a>
+                    </div><!--line-footer-->  
+                    <div class="btn-social">
+                        <a href="https://www.instagram.com/pedro_larentis" target="_blank"><button><i class="bi bi-instagram"></i></button></a>
+                        <a href="https://github.com/larentispedro" target="_blank"><button><i class="bi bi-github"></i></button></a>
+                        <a href="https://www.linkedin.com/in/pedro-augusto-larentis-maldaner-99a974271" target="_blank"><button><i class="bi bi-linkedin"></i></button></a>
+                    </div><!--btn-social-->
+                </div><!--flex-->
+               </div><!--line-footer-->   
+
+               <div class="line-footer borda">
+                    <p><i class="bi bi-envelope-fill"></i> <a href="mailto:pedro.augusto@unoesc.edu.br">pedro.augusto@unoesc.edu.br</a></p>    
+               </div><!--line-footer-->          
+            </div><!--interface-->
+        </footer>
+
+</body>
+</html>
+ 
